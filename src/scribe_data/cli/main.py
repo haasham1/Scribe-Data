@@ -4,6 +4,9 @@ Setup and commands for the Scribe-Data command line interface.
 """
 
 #!/usr/bin/env python3
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 from pathlib import Path
 
